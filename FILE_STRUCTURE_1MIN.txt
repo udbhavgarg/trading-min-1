@@ -1,0 +1,15 @@
+📁 trading-bot-1min/
+│
+├── 📄 config_1min.py              ⭐ Update with your credentials! 
+├── 📄 utilities_1min.py           Helper functions for 1-min
+├── 📄 fast_trading_bot_1min.py   Main fast trading bot
+├── 📄 logger_setup.py             Logging (from before)
+├── 📄 stock_selector.py           Stock selection (from before)
+├── 📄 run_1min.py                 Easy launcher
+│
+├── 📋 requirements_1min.txt       Dependencies
+├── 📋 FAST_TRADING_GUIDE.md       📖 This guide! 
+├── 📋 README. md                   General info
+│
+└── 📁 logs/
+    └── trading_bot_1min_*. log    Trading logs
